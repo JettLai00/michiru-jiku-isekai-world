@@ -109,6 +109,7 @@ This matters, because "made with code only" is easy to claim.
 | What you see | Why | What to do |
 | --- | --- | --- |
 | `npm` is not found | Node.js is not installed, or the window was open before you installed it | Install it, then open a new window |
+| `npm install` warns about install scripts of `esbuild` | Newer versions of npm do not run them by themselves | Nothing. The explorer works without them |
 | `npm start` says it could not read `package.json` | The window is in another folder | Go into the unpacked folder with `cd`. It is the one that holds `package.json` |
 | `npm start` says the address is in use | Something else runs on port 4173 | Start it with another one: `PORT=4180 npm start` |
 | The page stays on "Building the land…" | The graphics card is still working, or WebGL 2 is off | Wait ten seconds. Then look at the console of the browser |
