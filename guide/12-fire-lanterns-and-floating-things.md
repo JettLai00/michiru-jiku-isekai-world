@@ -354,7 +354,7 @@ export function makeSmoke({noise, clock, at, count = 24}) {
       varying vec3 life;
       void main() {
         float n = texture2D(noise, q * .12 + life.yz + life.x * .1).r;
-        float shape = smoothstep(1., .1, length(q) + (.5 - n) * 1.6);
+        float shape = 1. - smoothstep(.1, 1., length(q) + (.5 - n) * 1.6);
         float fade = smoothstep(0., .15, life.x) * pow(1. - life.x, 1.5);
         vec3 colour = mix(vec3(.6, .25, .1), vec3(.3, .32, .38), smoothstep(0., .3, life.x));
         gl_FragColor = vec4(colour * (.6 + .7 * n), shape * fade * .3);
@@ -363,14 +363,14 @@ export function makeSmoke({noise, clock, at, count = 24}) {
   })
   const mesh = new THREE.Mesh(smoke, material)
   mesh.frustumCulled = false
-  mesh.renderOrder = 1                                 // behind the flame, so draw it first
+  mesh.renderOrder = -1                                // behind the flame, so draw it first
   return mesh
 }
 ```
 
 ![The examples of this chapter together: two flames warm a wall, smoke rises, fireflies glow, and lava lies on the right](images/air-example-fire.jpg)
 
-Smoke is drawn before the flame (`renderOrder`), so the bright flame stays on top. The colour goes from warm to cold within the first third of its life. Right above the fire, smoke is lit from below. Higher up it is only grey. This small change of colour connects smoke and fire.
+In this example smoke is drawn before the flame (`renderOrder`), so the bright flame stays on top. The colour goes from warm to cold within the first third of its life. Right above the fire, smoke is lit from below. Higher up it is only grey. This small change of colour connects smoke and fire.
 
 Four rules for every kind of smoke here:
 
@@ -594,7 +594,7 @@ leaf.yz=mat2(cos(a*7.),sin(a*7.),-sin(a*7.),cos(a*7.))*leaf.yz;
 tint=mix(vec3(1.,.32,.517),vec3(1.,.874,.965),.47+.47*sin(a*8.));
 ```
 
-About 2600 petals fall in the whole valley (1490 on a phone), and none of them exists for the program. The line with `p.y-=27.` puts those that would fall through the roof of the main house under the ground. A test for each picture would be more exact, but this is one line and costs nothing.
+About 2500 petals fall in the whole valley (1400 on a phone), and none of them exists for the program. The line with `p.y-=27.` puts those that would fall through the roof of the main house under the ground. A test for each picture would be more exact, but this is one line and costs nothing.
 
 **Bubbles** in the Blue Deep grow a little while they rise, as real ones do, since the pressure falls. **Snow** and the dust of the High Road live in a box around the camera, see [chapter 11](11-skies-clouds-and-weather.md#snow-and-rain-that-are-always-where-you-are).
 
@@ -662,7 +662,7 @@ The number of cards is almost never the problem. **The area is.** 2000 fireflies
 | Few draws | All fireflies, all torches, all sparks: one draw each |
 | No work in the program | Only the time value changes |
 | No huge cards before the eye | Fade below 1 to 4 metres, and a largest size for points |
-| Fewer on phones | 46 sparks and not 90, 1490 petals and not 2620, 28 flame steps and not 60 |
+| Fewer on phones | 46 sparks and not 90, 1400 petals and not 2500, 28 flame steps and not 60 |
 | Nothing in the far distance | Fade out at 20 to 90 metres, depending on size |
 | Few lamps | One travelling lamp in place of many |
 

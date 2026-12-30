@@ -116,7 +116,7 @@ All lands answer the same call. What happens inside is very different, and it is
 | The Veil | A meadow with dark water between the ways | The shore of Aster, with two bays cut out where no path runs |
 | Skysea | Islands in the air | A plateau, minus everything further than 4.1 m from a path and 18 m from a place |
 | Blue Deep | A sea floor of soft dunes | `5.6+10*smooth(-17,85,z)`, wide hills, waves of 1.75 m |
-| Cobalt Line | A chalk cliff 60 m above the sea | The height is constant, only the edge is a curve |
+| Cobalt Line | A chalk cliff 60 m above the sea | The height stays near 60 m, the edge is a curve |
 | Crown Vale | A tilted alpine valley | A plane that leans in two directions, plus three hills |
 | Starwatch | A camp on a high plateau | Level 59.8, with a flat camp blended in |
 | Hollow Castle | A terrace on a crag | One comparison: 9 inside the walls, -3 outside |
@@ -128,7 +128,7 @@ All lands answer the same call. What happens inside is very different, and it is
 
 Let us look at six of them closely.
 
-**Cobalt Line: the edge is the shape.** The level hardly changes. All the drama is in one curved line, the edge of the cliff:
+**Cobalt Line: the edge is the shape.** The level changes only gently. All the drama is in one curved line, the edge of the cliff:
 
 <!-- code: src/route.js -->
 ```js

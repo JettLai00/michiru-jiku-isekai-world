@@ -131,9 +131,9 @@ The first four bytes say how long the text is. The text says where each list beg
 
 | Figure | Shape | Triangles near | Triangles on a phone |
 |---|---|---|---|
-| Sea dragon | 667 kB | 23,000 | 7,200 |
-| Dragon King | 947 kB | 62,000 with the line | 26,000 |
-| Vesper | 1.3 MB | 78,000 with the line | 38,000 |
+| Sea dragon | 667 kB | 21,000 | 6,600 |
+| Dragon King | 947 kB | 60,000 with the line | 25,000 |
+| Vesper | 1.3 MB | 75,000 with the line | 32,000 |
 | Michiru | built into the page's own files | 93,000 | other players: 15,000, further away 7,600 |
 
 A bad line is normal on a phone. So the loader asks again after 1, 2, 4 and then every 8 seconds, ten times in all. That is about a minute:
@@ -337,7 +337,7 @@ What made them feel strong:
 - **Start with the strike.** The first stroke lasts 0.44 seconds and hits after 0.16. A long swing back looks good in a film and feels late under a finger.
 - **Hips first, then chest, then arm.** Give each the same movement a few hundredths of a second later.
 - **Hold the end.** The last pose stays a moment. The eye reads it there.
-- **Fade between moves** in 0.1 to 0.23 seconds in, and 0.24 to 0.45 out.
+- **Fade between moves** in 0.1 to 0.25 seconds in, and 0.2 to 0.45 out.
 
 ## Hair and cloth
 
@@ -426,7 +426,7 @@ Even a perfect face is dead while it stands still. Little is needed:
 
 | What | Values in the game |
 |---|---|
-| Blink | Every 4.4 to 4.7 seconds, about a fifth of a second long |
+| Blink | Michiru every 4.4 seconds, the others about every 2 to 3, always a fifth of a second long |
 | Breath | A slow sine wave in the chest, one breath in about four seconds |
 | Looking at you | From 9 metres, the eyes first and the head a little later |
 | Small habits | A look aside or a shift of weight every 4 to 10 seconds |

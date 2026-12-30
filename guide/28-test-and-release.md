@@ -75,7 +75,7 @@ node src/adventure/check-light.js
 
 A check that is content prints one line and ends. One that is not throws an error, and the process ends with a code other than 0. Every tool understands that.
 
-The game has 65 checks. One small script starts them all at the same time, because they share nothing. Here is a runner you can use:
+The game has 66 checks. One small script starts them all at the same time, because they share nothing. Here is a runner you can use:
 
 <!-- code: example -->
 ```js
@@ -100,7 +100,7 @@ for (const { file, ok, text } of results) {
 process.exit(results.every(result => result.ok) ? 0 : 1)
 ```
 
-Save it as `run-checks.mjs` and call `node run-checks.mjs src/scenes/check-*.js`.
+Save it as `run-checks.mjs` and call `node run-checks.mjs src/scenes/check-*.js`. Command Prompt on Windows does not understand the star: write the file names out there.
 
 ## The contract
 
@@ -294,7 +294,7 @@ console.log('The garden wall: the gap is open and ' + pushes + ' pushes stop.')
 
 It prints `The garden wall: the gap is open and 147 pushes stop.` Now change `x += 0.8` in the first loop to `x += 1.6`. The circles no longer touch, and it says `through the wall at -9.0`.
 
-For a land of this repository the frame is always the same:
+For a land of this repository the frame is always the same. Save the file in the top folder, next to `package.json`:
 
 <!-- code: example -->
 ```js
@@ -320,7 +320,7 @@ const world = {
 }
 scenes[id].enrich(world)
 
-// From the start of the land to its first place, along the path.
+// From the start of the land, 21 metres straight ahead.
 const start = locations[5]
 const body = { x: start.x, z: start.z, alt: 0, flying: false }
 for (let n = 0; n < 300; n++) stepBody(body, 0, -0.07, ground, solids, 0.18)
@@ -410,6 +410,13 @@ The folder now holds `index.html` and `main.bundle.js`, with three.js already in
 ```sh
 cp LICENSE my-app/frontend/LICENSE.txt
 cp node_modules/three/LICENSE my-app/frontend/THREE-LICENSE.txt
+```
+
+On Windows, in Command Prompt:
+
+```bat
+copy LICENSE my-app\frontend\LICENSE.txt
+copy node_modules\three\LICENSE my-app\frontend\THREE-LICENSE.txt
 ```
 
 **2. Add the button that every app needs.** It opens the player's own ISEKAI ZERO menu. Without it the app cannot go live. Put this into `my-app/frontend/index.html`, before `</body>`:
@@ -652,7 +659,7 @@ Write the lines for players, not for programmers. "Hold Z to fly down" is news. 
 
 1. **Make a camera flight wrong.** In [src/scenes/aster.js](../src/scenes/aster.js) change the last flight from `seconds:9` to `seconds:3`. Run `node src/scenes/check.js`. It says `Lake Aster shot 3 length`. Now restore it, change the point `[19,34,38]` to `[19,34,-900]` and run it again.
 2. **Widen a gap.** In [src/train-ground.js](../src/train-ground.js) change the last number of the first `add('coach',12.6,ROOF,1.55,1.5)` to `9` and run `node src/scenes/check-train.js`. It says `no way from wagon 0 with two jumps`.
-3. **Move a wall.** In [src/palace-ground.js](../src/palace-ground.js) change `upper:{half:23.6` to `upper:{half:25.6` and run `node src/scenes/check-palace.js`. The first number in the message is metres to the side of the middle, the second is metres along the palace. On the plan above, -128 is in the middle of the great hall on the right.
+3. **Move a wall.** In [src/palace-ground.js](../src/palace-ground.js) change `upper:{half:23.6` to `upper:{half:25.6` and run `node src/scenes/check-palace.js`. The first number in the message says how high above the floor she lands. The two after "above" are metres to the side of the middle and metres along the palace. On the plan above, -128 is in the middle of the great hall on the right.
 4. **Move a pillar.** In [src/throne-ground.js](../src/throne-ground.js) change the `-8` in `pillars` to `-12` and run `node src/scenes/check-throne.js`. It still passes. Stone, solids and check use the same measures, so nothing is torn apart. That is the goal.
 
 Put each number back afterwards.

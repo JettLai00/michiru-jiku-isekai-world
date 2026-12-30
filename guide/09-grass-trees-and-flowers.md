@@ -177,7 +177,7 @@ float full=smoothstep(0.,.08,share-blade.z);
 transformed.xz+=blade.xy*(full*inversesqrt(share)*1.06-1.);
 ```
 
-`share` is the part that remains, from 1 down to 0.34. `blade.z` is the rank of this blade in its tuft, between 0 and 1. If the rank is higher than the share, the blade folds together. `inversesqrt(share)` widens the others, so that the same amount of green is left. You will see this idea again with trees. It is the most useful trick in this chapter.
+`share` is the part that remains, from 1 down to 0.34. `blade.z` is the rank of this blade in its tuft, between 0 and 1. If the rank is higher than the share, the blade folds together. `inversesqrt(share)` widens the others, so that the loss of green hardly shows. You will see this idea again with trees. It is the most useful trick in this chapter.
 
 ### A meadow that walks with you
 
@@ -690,7 +690,7 @@ Note the comment beside `clone()`. three.js does not copy `customDepthMaterial` 
 
 ## Try it
 
-1. In [grove.js](../src/scenery/grove.js), change `.62).addScaledVector(out,.62)` to `.0).addScaledVector(out,.0)`. All leaves now have nearly the same normal, straight up. The crowns turn flat, although no leaf has moved.
+1. In [grove.js](../src/scenery/grove.js), change `.62).addScaledVector(out,.62)` to `.0).addScaledVector(out,.0)`, and a few lines below `corner,.42/size` to `corner,0`. All leaves now have nearly the same normal, straight up. The crowns turn flat, although the leaves have hardly moved.
 2. In [meadow.js](../src/scenery/meadow.js), change `.96` in `norm.push(side*dx*.68,.96,side*dz*.68)` to `.1`. The meadow gets dark and hard.
 3. In [world.js](../src/world.js), change `random(720+region*605)` to another number and reload. Try several numbers. Look for the most beautiful forest and keep it. A seed is a design decision like any other.
 4. In [turf.js](../src/scenery/turf.js), change `.34` in `fewest` to `1`. All blades are kept. Can you see a difference? If not, you have just learned what level of detail is for.

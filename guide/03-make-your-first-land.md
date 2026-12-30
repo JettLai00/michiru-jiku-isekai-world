@@ -1546,7 +1546,7 @@ export function addMill(land) {
 ```
 
 - The mill stands 40 cm deep in the ground: `height(x, z) - .4`. On a slope one side would float otherwise.
-- The windows are boxes that stick out of the wall by a few centimetres, a wooden one and a smaller dark one inside. They throw small shadows, and that is why you believe them.
+- The windows are boxes that stick out of the wall by about a third of a metre, a wooden one and a smaller dark one inside. They throw small shadows, and that is why you believe them.
 - The sails turn, so they are a mesh of their own. They must not throw a shadow, because the shadows were drawn once and would stand still.
 - `land.moves.push(...)` turns them a little before each picture. This is the only thing in the land that JavaScript moves.
 
@@ -2177,7 +2177,8 @@ const shrink = `
   varying vec2 at;
   uniform sampler2D source; uniform vec2 pixel; uniform float first;
   vec3 tap(vec2 d) {
-    vec3 c = min(texture2D(source, at + d * pixel).rgb, 20.);
+    vec3 c = texture2D(source, at + d * pixel).rgb;
+    c = c.r + c.g + c.b < 1e4 ? clamp(c, 0., 20.) : vec3(0.);   // a broken pixel must not spread
     if (first > .5) c *= smoothstep(.75, 1.5, max(c.r, max(c.g, c.b)));
     return c;
   }
@@ -2794,7 +2795,7 @@ export function enrich(world) {
 | --- | --- |
 | [install.js](../src/realms/install.js) | Import `realm` and `build`, then `regions.push({...bay, build: shoreland})` at the end. The place in this list is the number of your land: the 15th land has number 14 |
 | [regions.js](../src/regions.js) | Nothing. It holds the first eight lands. `install.js` adds the others to the same list |
-| [scenes/index.js](../src/scenes/index.js) | `import * as bay from './bay.js'` and `bay` at the end of `scenes`. The order must be the same |
+| [scenes/index.js](../src/scenes/index.js) | `import * as bayScene from './bay.js'` and `bayScene` at the end of `scenes`. The order must be the same |
 | [toon.js](../src/cast/toon.js) | One more line in `palettes`: shadow colour, edge colour, glow, contrast |
 | [sunlight.js](../src/cast/sunlight.js) | The number in the list `cloudy`, if shadows of clouds should drift over it |
 | [explore.js](explorer/explore.js) | The short name `'bay'` at the end of `slugs`, so that the explorer finds it |
@@ -2811,8 +2812,8 @@ regions.push({...bay, build: shoreland})        // after the push that is alread
 // src/scenes/index.js: import it and put it at the end of the list
 import * as bayScene from './bay.js'
 
-// src/cast/toon.js: the last line of palettes
-const bayPalette = [0x8490cb, 0xffdc92, .19, 1.10]
+// src/cast/toon.js: one more row at the end of `palettes`, after a comma
+//   [0x8490cb, 0xffdc92, .19, 1.10]   // Bay
 ```
 
 Then look at it and check it:
@@ -2865,7 +2866,7 @@ The palace in Blue Deep, the vault and the throne hall add rules for floors that
 
 1. **Another time of day.** In `step-3.js` set the sun to `0xff9a5c`, `SUN` to `(-.8, .22, .3)`, `HAZE` to `0xf2c4a8`. Run step 11. The long shadows come by themselves. Then change the two blues of the sky in `step-9.js`.
 2. **Another season.** Use only `red` and `amber` in `addTrees`, and turn the light grass in `step-4.js` to `vec3(.42, .36, .08)`. Or make `PAINT.pink` for a spring with blossoms.
-3. **Move the castle.** Set `ISLAND` to `{x: -20, z: -50}` in `step-2.js`. Island, castle, bridge and mirror all move together, because all of them ask the same object. What does not fit any more? Why?
+3. **Move the castle.** Set `ISLAND` to `{x: -20, z: -50}` in `step-2.js`. Island, castle and bridge move together, because all of them ask the same object. Then look at the mirror picture in the water of step 10. What does not fit any more? Why?
 4. **Your own building.** Write `addWell(land)` with `Pieces`: a ring of stone, two posts, a small roof. Put it beside the path near `(18, 84)`, call it before `addGrain`, and add it to `land.solid`.
 
 ## Common mistakes

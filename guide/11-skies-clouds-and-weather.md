@@ -128,11 +128,11 @@ camera.lookAt(-2, 1.6, -6)
 start()
 ```
 
-Two lines need an explanation, because every sky in this repository has them.
+Two lines need an explanation, because almost every sky in this repository has them.
 
 **The ball that you can never reach.** `mat3(viewMatrix)` keeps only the turning of the camera and drops its position. Then `gl_Position.z = gl_Position.w` puts every point at the farthest depth there is. A ball with a radius of 5 metres now looks like the end of the world, and no mountain can ever stand behind it.
 
-**The sky is drawn last.** `renderOrder = 100` seems odd for something that lies behind everything. But the graphics card can skip pixels where something nearer has already been drawn. In a forest the sky shader then runs only in the few gaps between the leaves.
+**Most skies are drawn last.** `renderOrder = 100` seems odd for something that lies behind everything. But the graphics card can skip pixels where something nearer has already been drawn. In a forest the sky shader then runs only in the few gaps between the leaves.
 
 ### Clouds on a ceiling
 
@@ -521,7 +521,7 @@ vec3 curtain(vec2 p,float seed){
 - `edge` adds three sines with different lengths. One alone is a snake, three are a curtain.
 - `strands` is noise that changes quickly from left to right and hardly from bottom to top (`.81*x` against `.044*p.y`). This gives the vertical rays.
 - `smoothstep(-.023,.045,y)` makes the lower edge fairly sharp. `exp(-y*…)` lets the light fade slowly upward. The other way round it looks like a rainbow.
-- Green below, blue above, magenta on top. That is also the order in nature.
+- Green below, blue above, magenta on top. In nature green is the most common too, but the red lies above it.
 
 The land uses three of them with different seeds, at 100 %, 68 % and 27 % strength. Then it does the thing that makes the light believable: the same slow pattern colours the snow and the rock (`aurora()` in the same file), green and violet in turn, on faces that look up. A light in the sky that leaves the ground unchanged is only a picture of a light.
 
@@ -611,7 +611,7 @@ export function makeSnow({clock, count = 2500}) {
         world = cameraPosition + mod(world - cameraPosition, box) - box * .5;
         vec4 view = viewMatrix * vec4(world, 1.);
         float far = length(view.xyz);
-        show = smoothstep(.8, 2.5, far) * (1. - smoothstep(12., 19., far));
+        show = smoothstep(.8, 2.5, far) * (1. - smoothstep(7., 12., far));
         gl_PointSize = clamp(70. / far, 1.5, 10.);
         gl_Position = projectionMatrix * view;
       }`,
@@ -694,7 +694,7 @@ Floating islands follow the same rule. Those of Sunreach exist in two levels of 
 
 | Part | Price | What keeps it low |
 | --- | --- | --- |
-| Sky ball | One shader for the free pixels | Drawn last, never overlapped |
+| Sky ball | One shader for the free pixels | Mostly drawn last, so hidden pixels cost nothing |
 | Stars | Up to 36,000 points | One draw, 2 pixels each |
 | Cloud cards | About 50 | One draw, sorted once |
 | Volume | 24 to 42 steps, each with up to 3 steps to the sun | A ninth of the pixels, early end, simple shadow cloud |

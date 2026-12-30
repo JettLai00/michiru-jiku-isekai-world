@@ -305,7 +305,7 @@ The loop looks into nine cells for each pixel. That is fine for one floor. For a
 
 ![Close view of the white dragon: rows of pearly scales with grooves between them beside a smooth folded belly](images/ground-hide.jpg)
 
-The file of the dragon is called `porcelain.js`, but there are no plates in it. It holds the hide: a picture of 384 by 384 with 16 cells in each direction. It stores the slope in red and green, the height in blue and the tone in alpha. The slope is computed beforehand, so the shader can tilt the light without comparing pixels.
+The file of the dragon is called `porcelain.js`, but there are no plates in it. It holds the hide: a picture of 384 by 384 with 16 cells in each direction. It stores the slope in red and green, the height in blue and the tone in alpha. To tilt the light, the shader compares the height of neighbouring pixels. The stored slope is not used here.
 
 ## Wood
 
@@ -506,7 +506,7 @@ map=new T.CanvasTexture(el);map.colorSpace=T.SRGBColorSpace;map.anisotropy=4
 
 Three quarters of the chips sit at the rim, where enamel breaks first. Each chip is drawn three times: pale ground, brown ring, dark heart.
 
-The moons are not in the list. They are drawn inside the sky shader, a circle with light from one side and noise for the seas. And there is one exception to the rule of this chapter: the faces of the traders in Lanternwick. They are a small painting, not code, packed as text into [trader-face.js](../src/realms/trader-face.js).
+The moons are not in the list. They are drawn by shaders, in the sky itself or on a square of their own: a circle with light from one side and noise for the seas. And there is one exception to the rule of this chapter: the faces of the traders in Lanternwick. They are a small painting, not code, packed as text into [trader-face.js](../src/realms/trader-face.js).
 
 ### A leaf card
 
@@ -717,7 +717,7 @@ Eight boxes and planes, one noise picture, five recipes. There is no shadow and 
 
 1. In [castle.js](../src/realms/castle.js), find `vec2(.625,1.38)` in `masonry`. It says how many blocks fit into a metre. Change it to `vec2(.3,.7)`. The castle is now built by giants, and it looks smaller. The size of stones tells the eye how large a building is.
 2. In the same function, change `.7*seam` to `0.` and `material.userData.bump=1.25` to `0`. You see how much of a wall is joint and relief.
-3. In [horizon.js](../src/scenery/horizon.js), change `random(483)` to another number. All rock, clouds and moss of all lands change, and every place still looks right. That is the sign of good rules.
+3. In [horizon.js](../src/scenery/horizon.js), change `random(483)` to another number. Most rock, clouds and moss in all lands change, and every place still looks right. That is the sign of good rules.
 4. In [scenes/rail.js](../src/scenes/rail.js), change the text of the sign and raise `46` to `300`. Open the land `rail` and look for the board near the start.
 
 ## Common mistakes

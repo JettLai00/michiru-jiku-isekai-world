@@ -144,7 +144,7 @@ One question, four possible answers: the road, a room, the Dragon Palace of Blue
 
 ## A land is a row of data and a builder
 
-The first eight lands stand in [src/regions.js](../src/regions.js) as plain data: a name, five places with their texts, and a closing line. Their shapes and builders are chosen by number inside `route.js` and `world.js`. That was fine for eight lands. It does not scale well, because each new land needs a change in several files.
+The first eight lands stand in [src/regions.js](../src/regions.js) as plain data: a name and five places (those of Lake Aster stand in `route.js`). The diary texts of the places are left blank in this copy. Their shapes and builders are chosen by number inside `route.js` and `world.js`. That was fine for eight lands. It does not scale well, because each new land needs a change in several files.
 
 The six later lands do it better. All that is special about them stands in their own row, and one file adds them:
 
@@ -269,7 +269,8 @@ Now one object collects what builders need. This is the most important object in
 | `tex` | One small tiling noise picture, made in code | `noiseMap()` in [horizon.js](../src/scenery/horizon.js) |
 | `mobile` | Phone or not | `makeWorld` |
 | `sun` | The directional light, so that an art layer may recolour it | `makeWorld` |
-| `look`, `chroma`, `night` | The numbers for the final picture | the `look` of the art layer |
+| `look`, `chroma` | The numbers for the final picture | the `look` of the art layer |
+| `night` | Whether it is the clear night of Starwatch | `makeWorld` |
 | `pigments` | Shadow colour and rim colour of the land | [toon.js](../src/cast/toon.js) |
 | `glow` | A second scene for spells, drawn with its own depth handling | [glow.js](../src/real/glow.js) |
 | `trees` | Where the big trees stand | `forest()` in `world.js` |
@@ -379,7 +380,7 @@ function frame(ms){
 1. The browser calls `frame` before it paints, usually 60 times a second.
 2. While the shaders are not ready, nothing is drawn.
 3. `dt` is the time since the last frame in seconds. It is never more than a tenth of a second. If the page was asleep for a minute, she does not jump a minute ahead through a wall.
-4. Movement first, then the picture. While a building film plays, the film moves the camera and nobody walks.
+4. Movement first, then the picture. While the building film of Lake Aster plays, the film moves the camera and nobody walks.
 
 The loop of the game (`src/main.js`, in the game, not in this repository) is the same with more cases: a paused page, a talk, a film, saving after she stood still.
 
@@ -475,7 +476,7 @@ The **High Road** joins all lands on foot, over 5.3 kilometres of paths. It is f
 
 ## From source to page
 
-The browser could load the source files one by one. That would be about 180 requests. esbuild joins them into one script and makes it small:
+The browser could load the source files one by one. That would be about 170 requests. esbuild joins them into one script and makes it small:
 
 <!-- code: guide/explorer/serve.mjs -->
 ```js

@@ -21,7 +21,8 @@ const shrink = `
   varying vec2 at;
   uniform sampler2D source; uniform vec2 pixel; uniform float first;
   vec3 tap(vec2 d) {
-    vec3 c = min(texture2D(source, at + d * pixel).rgb, 20.);
+    vec3 c = texture2D(source, at + d * pixel).rgb;
+    c = c.r + c.g + c.b < 1e4 ? clamp(c, 0., 20.) : vec3(0.);   // a broken pixel must not spread
     if (first > .5) c *= smoothstep(.75, 1.5, max(c.r, max(c.g, c.b)));
     return c;
   }

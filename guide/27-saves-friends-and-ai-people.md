@@ -26,7 +26,7 @@ This chapter is about everything that happens outside your own screen: progress 
 
 ## What belongs to the platform
 
-The game uses these calls of the ISEKAI ZERO Apps SDK. An SDK is a set of ready functions that a platform gives you.
+These are the most important calls the game uses from the ISEKAI ZERO Apps SDK. An SDK is a set of ready functions that a platform gives you.
 
 | Call | What the game uses it for |
 |---|---|
@@ -74,6 +74,7 @@ export function journal(store, key, blank) {
       status = 'ready'
     } catch {
       // Not read is not the same as empty. Nothing may be written now.
+      state = structuredClone(blank)
       status = 'closed'
     }
     return status === 'ready'

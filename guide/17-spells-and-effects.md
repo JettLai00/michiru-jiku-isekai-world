@@ -140,7 +140,7 @@ export const over=t=>{const u=t-1;return 1+2.4*u*u*u+1.4*u*u}
 | Function | Movement | Used for |
 | --- | --- | --- |
 | `out` | Fast, then slower and slower | Everything that is thrown out by a blow |
-| `fall` | Slow, then faster and faster | Falling, being pulled |
+| `fall` | Slow, then faster and faster | Falling, being pulled. No spell needs it at the moment |
 | `soft` | Slow at both ends | Dimming, breathing |
 | `over` | Goes a bit too far and comes back | Signs that pop in, crystals that jump up |
 
@@ -198,7 +198,7 @@ If every spell is a round glow in another colour, the player learns nothing. Cov
 | Fourth | A lance, then a crown of crystal | Up from the ground | Crystals, wave |
 | Charged | A constellation of seven stars, a seal, seven spears | From all sides to one point | Strokes, signs |
 | Moon | A pearl that opens into a tide | Outward along the ground | Dome, waves, wash |
-| Sun | A small sun, a pillar, a burning court | Down from the sky | All of them |
+| Sun | A small sun, a pillar, a burning court | Down from the sky | All but the crystals |
 
 The direction is part of the body. Across, up, inward, outward, down: the four quick strokes follow each other in a row, and because each moves in another direction, the row feels like a dance and not like one stroke four times.
 
@@ -434,7 +434,7 @@ All rings share one pass of the final picture. They cost the same whether there 
       c=c*(1.-min(m.a,1.))+m.rgb;
 ```
 
-The first line darkens the land, a bit more at the edges than in the middle, so the eye goes to the spell. The third lays the light over it. Compare the castle in the first and the fifth picture of the sun spell: its colours are the same, only the light is not. The quick strokes do not dim at all. A picture that gets darker twice in a second would be tiring.
+The first line darkens the land, a bit more at the edges than in the middle, so the eye goes to the spell. The third lays the light over it. Compare the castle in the first and the fifth picture of the sun spell: its colours are the same, only the light is not. The first three quick strokes do not dim at all, the fourth only a little. A picture that gets darker twice in a second would be tiring.
 
 ## Warnings that are fair
 

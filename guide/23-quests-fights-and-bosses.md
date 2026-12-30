@@ -6,7 +6,7 @@ A beautiful land is worth a walk. Something to do makes you stay. This chapter s
 
 **In short**
 
-- Every attack has three parts: it warns, it strikes, it rests. The place of the strike is fixed when the warning begins.
+- Every attack has three parts: it warns, it strikes, it rests. The place of the strike is fixed when the warning begins. Only the Chalk Mole follows you a little longer under the ground.
 - A hit is felt through many small things: a short stop, a push, a sound, a number.
 - Creatures, items, quests and boss moves are tables. The code that reads them is small.
 - A quest never stores "step 3". It looks at what has happened and finds the step.
@@ -143,7 +143,7 @@ Each kind lives in one land only. Slimes are the exception: they live in every l
 
 ### Everyone sees the same creatures
 
-The creatures stroll around while nobody is near. Two players side by side must see them in the same place, but sending every step would be a waste. So the walk is computed from the clock: the number of the creature and the current minute give the next place. Every page gets the same answer without a single message. Only when a creature hunts somebody does the page of that player lead it.
+The creatures stroll around while nobody is near. Two players side by side must see them in the same place, but sending every step would be a waste. So the walk is computed from the clock: the number of the creature and the current time, in steps of about ten seconds, give the next place. Every page gets the same answer without a single message. Only when a creature hunts somebody does the page of that player lead it.
 
 ## Her side of the fight
 
@@ -163,7 +163,7 @@ The great spell needs a full ring of energy. Every star that hits gives 4, a cre
 
 Numbers do not feel like anything. These do, all in the same moment:
 
-- The game stops for 0.055 seconds on strong hits. This is called hit-stop. You do not see it, you feel it.
+- The game stops for 0.055 seconds on hits above 100 damage. This is called hit-stop. You do not see it, you feel it.
 - The creature flinches, squeezes its eyes shut and is pushed 15 to 20 centimetres, by a strong blow a metre or more.
 - A number jumps up. One of about six is a strong hit with one and a half times the damage.
 - The camera shakes a little, but only for blows over 100.

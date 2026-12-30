@@ -404,13 +404,14 @@ function walk(x, z, dx, dz) {
 const end = walk(0, 8, 0, -1)
 if (end.z > hall.back + .1) throw new Error('the way to the back is blocked at ' + end.z)
 for (let i = 0; i < 24; i++) {
+  // From the middle of the hall she can leave in every direction.
   const a = i * Math.PI / 12, p = walk(0, 4, Math.sin(a), Math.cos(a))
-  if (floorAt(p.x, p.z) === null) throw new Error('fell out of the room')
+  if (Math.hypot(p.x, p.z - 4) < 1) throw new Error('something stands in the way in direction ' + i)
 }
 console.log('every way is open')
 ```
 
-Run it with `node test.js` after each change of the plan. It takes less than a second, and it never gets bored.
+Save it as `test.js` and tell Node once that the folder uses `import`: `npm pkg set type=module`. Then run `node test.js` after each change of the plan. It takes less than a second, and it never gets bored.
 
 ## Try it
 

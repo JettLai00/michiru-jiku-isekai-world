@@ -376,6 +376,7 @@ uniform vec2 pixel;
 uniform float first;
 vec3 tap(vec2 d) {
   vec3 c = texture2D(source, at + d * pixel).rgb;
+  c = c.r + c.g + c.b < 1e4 ? clamp(c, 0., 24.) : vec3(0.);   // a broken pixel must not spread
   if (first > .5) {
     float bright = max(c.r, max(c.g, c.b));
     c *= smoothstep(.72, 1.5, bright) / (1. + bright * .12);
@@ -519,10 +520,10 @@ renderer.setAnimationLoop(() => lens.draw(scene, camera))
 
 Things to know when you use it in your own project:
 
-- **Nothing else may do tone mapping.** Leave `renderer.toneMapping` at its default, `NoToneMapping`, or the curve runs twice.
+- **Nothing else may do tone mapping.** Leave `renderer.toneMapping` at its default, `NoToneMapping`. three.js skips it while it draws into a render target, but a shader that draws to the screen and holds `#include <tonemapping_fragment>` would get a second curve.
 - **Make lamps brighter than white.** `new THREE.Color(9, 4.4, 1.3)` is allowed and is the only thing a lamp needs to glow.
 - **Your own shader materials** must write linear colour. End them with `#include <colorspace_fragment>`. In a render target this does nothing, on the screen it turns linear into sRGB. The same material then works in both ways.
-- **See-through things** write no depth, so they have no ink. That is usually what you want.
+- **See-through things** should not write depth. Set `depthWrite: false` yourself, because `transparent: true` does not do it. Then they have no ink of their own, and that is usually what you want.
 - `lens.uniforms.glow.value` and the others can be changed while the program runs. Build yourself a few sliders for the first evening.
 
 Good next steps, in the order of what they give: lift and gain (two lines), grain (one line), contact shade (one more pass), light shafts.

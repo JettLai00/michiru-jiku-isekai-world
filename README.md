@@ -69,6 +69,8 @@ The film shows Lake Aster, in the order in which its parts stand on each other. 
 | 11 | [toon.js](src/cast/toon.js), [sunlight.js](src/cast/sunlight.js) | **Colour and light.** Coloured shadows, soft steps, the shade of clouds | [Chapter 6](guide/06-painted-surfaces.md) |
 | 12 | [lens.js](src/real/lens.js) | **The final picture:** glow, ink, light shafts, film curve | [Chapter 7](guide/07-the-final-picture.md) |
 
+`route.js` holds the ground of many lands, so it is not counted in the 13 files of Lake Aster.
+
 ### How small is it?
 
 | What | Size |
@@ -193,7 +195,7 @@ This repository holds an **explorer**: a page on which you walk and fly through 
 
 1. Install [Node.js](https://nodejs.org), version 20 or newer.
 2. At the top of this page press **Code → Download ZIP**, and unpack the file.
-3. Open **Terminal** on a Mac, or **Command Prompt** on Windows. Type `cd` and a space, drag the unpacked folder into the window and press Enter.
+3. Open **Terminal** on a Mac, or **Command Prompt** on Windows. Type `cd` and a space (on Windows `cd /d` and a space), drag the unpacked folder into the window and press Enter.
 4. Type these two lines, one after the other:
 
    ```sh
@@ -220,7 +222,7 @@ The page runs only on your computer. **Ctrl + C** in the same window stops it. I
 | Command | What it does |
 | --- | --- |
 | `npm run tutorial` | Shows the land you build in [chapter 3](guide/03-make-your-first-land.md), step by step, on <http://localhost:4174> |
-| `npm test` | Walks every path and pushes at every wall, without a browser |
+| `npm test` | Checks all lands, camera flights and spells, and walks through the palace, the throne hall, the train and the caldera, without a browser |
 
 **Four ways to begin**
 

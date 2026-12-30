@@ -363,7 +363,7 @@ Many people get dizzy from some kinds of movement on a screen, and you may not b
 | --- | --- |
 | Look speed | A slider from 40 to 200 %. Hands and mice are different |
 | Reduced motion (from the operating system) | No bobbing of the head, no trails, no bending of the picture. Wind and water stand still, and the follow camera has no delay |
-| No turning by itself | The view turns only when you turn it. There are two exceptions: a guide you have switched on, and a short look down while you land |
+| No turning by itself | The view turns only when you turn it. There are three exceptions: the view levels out by itself when you play with a thumb, a guide you have switched on, and a short look down while you land |
 | Small head bob | 1.9 centimetres. You notice when it is missing, but not when it is there |
 | No sudden change of the lens | The field of view on foot is fixed |
 | Everything with keys | Walking, turning, jumping and flying need no mouse |

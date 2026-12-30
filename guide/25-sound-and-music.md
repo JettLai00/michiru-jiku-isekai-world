@@ -329,7 +329,7 @@ Create this inside the first tap as well. Some phones only allow a player to sta
 | From one land to the next | 2.2 s |
 | Into a fight | 0.7 s |
 | Back from a fight | 2.6 s, and the land's piece goes on where it was |
-| Pause between two pieces | 4 s |
+| From one piece to the next | 4 s, they overlap |
 
 Music that starts from the beginning after every small fight gets on your nerves in ten minutes. Remember the place.
 
@@ -365,7 +365,7 @@ export const ring=(age,speed=6,hold=1.1)=>age<=0||age>hold*7?0:sin(age*speed)*ex
 
 1. Start the wind and move the filter with a slider from 100 to 2000. Find snow, sea and desert.
 2. Change the numbers in `bell` to 1, 2, 3, 4, 5. It becomes an organ. This is the difference between clean and unclean multiples.
-3. Write four bars of your own in `score.js`. Then change the scale to `[0, 2, 3, 5, 7, 8, 10]` (minor) and listen again.
+3. Write four bars of your own in the `song` of the small player above. Then change the scale to `[0, 2, 3, 5, 7, 8, 10]` (minor) and listen again.
 4. Play any page of the game for five minutes and write down every sound you noticed. Then ask which one you would miss.
 
 ## Common mistakes

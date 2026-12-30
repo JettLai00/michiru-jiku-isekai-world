@@ -235,7 +235,7 @@ Let us make one for Lake Aster: walk down the path, go through a stone arch, and
 
 ![Third moment: the arch is behind. The castle stands free over the lake, a tree in the lower left corner](images/magic-own-3.jpg)
 
-![Last moment: the camera has risen a little and rests on the castle](images/magic-own-4.jpg)
+![Last moment: the camera has come out over the slope and rests on the castle](images/magic-own-4.jpg)
 
 **Step 1. Say it in one sentence.** "Down the path, through the arch, and there is the castle." It has a beginning, something in the way, and a reward.
 
@@ -258,7 +258,7 @@ const throughTheArch = {
 }
 ```
 
-The first camera point is 1.7 metres above the ground, at eye height. In the arch it is 2.4 metres up. After it the camera climbs to 11 metres above the falling slope, so that the meadow opens. The first `look` point is the arch. After that the eye runs ahead to the castle, 150 metres beyond.
+The first camera point is 1.7 metres above the ground, at eye height. In the arch it is 2.4 metres up. After it the ground falls away faster than the camera, until it flies 11 metres above the slope and the meadow opens. The first `look` point is the arch. After that the eye runs ahead to the castle, about 250 metres beyond.
 
 **Step 4. Fly it.** Put the object as the first entry of `shots` in [src/scenes/aster.js](../src/scenes/aster.js), reload `?land=aster` and press **T**.
 

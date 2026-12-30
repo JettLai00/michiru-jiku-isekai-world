@@ -63,8 +63,8 @@ flowchart TD
   A[Colour of the surface] --> B[Normal: where the surface looks]
   B --> C[Relief and grain]
   C --> D[three.js adds sun, shadow, sky and lamps]
-  D --> E[Shared light: sky fill, cloud shade, contact]
-  E --> F[Three steps, coloured shade, rim, leaves]
+  D --> E[Shared light: sky fill, cloud shade]
+  E --> F[Three steps, coloured shade, rim, leaves, contact]
   F --> G[Haze]
 ```
 
@@ -360,7 +360,7 @@ The rest happens by itself.
 
 ## Your own painted light
 
-Here is a small version of all this for your own game: relief, stain, three steps, coloured shade and rim in about 80 lines. It goes with the small land from [chapter 5](05-light-and-shadow.md#a-small-land-of-your-own).
+Here is a small version of all this for your own game: relief, stain, three steps, coloured shade and rim in about 70 lines. It goes with the small land from [chapter 5](05-light-and-shadow.md#a-small-land-of-your-own).
 
 | Before | After |
 | --- | --- |

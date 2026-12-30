@@ -8,7 +8,7 @@ Each land of Ardora began with one sentence, and everything in it had to serve t
 
 - One idea, one landmark, one pair of colours. If you cannot say a land in one sentence, it is two lands.
 - Lands that follow each other should differ. Here a night follows a sunset, and the deep sea follows the high sky.
-- Shadows are never grey. Every land has its own shadow colour and its own colour for bright edges, and they are nearly opposites.
+- Shadows are never grey. Every land has its own shadow colour and its own colour for bright edges. By day the two are nearly opposites, in the lands of night and water they lie closer together.
 - Each land has one technical idea that no other land has. The rest is shared.
 - The six later lands are built from fewer and larger meshes, so they need far fewer draw calls.
 
@@ -259,7 +259,7 @@ Every giant is one mesh, although its legs, ears and trunk move:
 // loft: the same silhouette for a quarter of the triangles.
 ```
 
-From far away only the list `far` is drawn. It uses the same points and leaves half of them out in each direction. So there is no second model, no extra memory, and the outline stays the same.
+From far away only the list `far` is drawn. It uses the same points and leaves half of them out in each direction. So there is no second model, almost no extra memory, and the outline stays the same.
 
 **Files:** [giants.js](../src/scenery/giants.js), [scenes/vale.js](../src/scenes/vale.js)
 

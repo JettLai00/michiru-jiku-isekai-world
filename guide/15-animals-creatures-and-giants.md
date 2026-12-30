@@ -458,7 +458,7 @@ A creature that stands still is never quite still. These are the numbers from ri
 | Sway | A lean of 2 degrees from side to side, with another rhythm than the breath |
 | Late parts | Hat, ears and tail follow on a spring |
 
-Use waves with lengths that do not fit together, for example `sin(t * 1.15)` and `sin(t * 2.3 + 1)` and `sin(t * .41) * sin(t * .23)`. Then the pattern does not repeat for a long time. And start each creature at another moment, or a group will breathe together like a choir.
+Use waves with lengths that do not fit together, for example `sin(t * 1.15)` and `sin(t * 1.87 + 1)` and `sin(t * .41) * sin(t * .29)`. Then the pattern does not repeat for a long time. And start each creature at another moment, or a group will breathe together like a choir.
 
 **Looking at the player** is one of the cheapest ways to make something feel alive. The hatchling in hatch.js turns its body towards you slowly and its head at once:
 
@@ -576,7 +576,7 @@ Around it fly 27 smaller drakes, nine of each colour, in three draw calls. They 
 
 ![A small goblin trader with goggles, red scarf, purple coat and a glowing blue bottle stands on a street in Lanternwick](images/made-trader.jpg)
 
-Eleven goblins sell and stroll in Lanternwick. One goblin has a head, an arm with a potion, two boots, a belt with scarf, trousers and a coat. That is seven parts. Eleven goblins with seven parts would be 77 draw calls. So it is turned round: all heads are one draw call, all left boots another, and so on. That makes seven calls for those near you and seven for a simpler version of those further away, no matter how large the crowd is.
+Eleven goblins sell and stroll in Lanternwick. One goblin has a head, an arm with a potion, two boots, a belt with scarf, trousers and a coat. That is seven parts. Eleven goblins with seven parts would be 77 draw calls. So it is turned round: all heads are one draw call, all left boots another, and so on. That makes seven calls for those near you, on a laptop seven more for their ink lines, seven for a simpler version of those further away and one for the shadows under them, no matter how large the crowd is.
 
 <!-- code: src/realms/village-folk.js -->
 ```js

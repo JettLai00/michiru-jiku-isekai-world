@@ -27,7 +27,7 @@ The story of this game fits in one sentence: a girl and her winged cat tie loose
 |---|---|---|---|
 | A line or a card | 3 to 8 seconds | goes on | Most things: a thought, a hint, an answer |
 | A live scene | 6 to 15 seconds | the camera is guided | Showing a place, a door that opens |
-| A film | 6 to 10 seconds, the opening is longer | waits | Moments people should remember |
+| A film | 6 to 11 seconds, the opening is longer | waits | Moments people should remember |
 
 Begin with the card. If it works as a card, it does not need to be a film. The story of the game has many scenes and few films, and players reach the next great moment faster because of it.
 
@@ -60,7 +60,7 @@ export const scenes = {
 }
 ```
 
-Two rules are checked by a script. The shots must last at least as long as the film, or the live version would end too early. And every line must be readable before the next one comes.
+Two rules are checked by a script. When the film is missing, the live version must tell the scene to its end. And every line must stay long enough to be read before the next one comes.
 
 ## Films from the game's own models
 
@@ -108,7 +108,7 @@ export async function film(path, { patience = 700, melt = 580 } = {}) {
   video.src = URL.createObjectURL(await answer.blob())
   Object.assign(video.style, {
     position: 'fixed', inset: 0, width: '100%', height: '100%', objectFit: 'contain',
-    background: '#000', opacity: 0, transition: `opacity ${melt}ms`
+    background: '#000', opacity: 0, pointerEvents: 'none', transition: `opacity ${melt}ms`
   })
   document.body.append(video)
   let last = -1, moved = 0
@@ -148,7 +148,10 @@ let clip = null
 export async function tell(scene, sound) {
   // Eight seconds at most. Then the live version has to do.
   const late = new Promise(done => setTimeout(done, 8000, null))
-  clip = await Promise.race([film(scene.film).catch(() => null), late])
+  const coming = film(scene.film).catch(() => null)
+  clip = await Promise.race([coming, late])
+  // A film that comes too late is put away again.
+  if (!clip) coming.then(tooLate => tooLate?.end())
   clip?.begin(sound)
   return clip ? 'film' : 'live'
 }
@@ -223,7 +226,7 @@ The parts that a film brings, such as an opened door, must happen in every case:
 
 ## One line that says what is next
 
-A player who comes back after a week has forgotten everything. One line in the corner helps: where to go, in at most six words. It is found the same way as the step of a quest. Look at the save, take the first thing that is not done.
+A player who comes back after a week has forgotten everything. One line in the corner helps: where to go, in a few words. It is found the same way as the step of a quest. Look at the save, take the first thing that is not done.
 
 <!-- code: example -->
 ```js
@@ -249,7 +252,7 @@ About puzzles, one more rule from the game: when you take the wrong star, only t
 
 ## Publish a story in chapters
 
-A long story is never finished on the day you want to show it. In this game all chapters are in the code, but the build is told how many may be played:
+A long story is never finished on the day you want to show it. In this game all chapters are in the code, but the build is told how many may be played (this script belongs to the game and is not in this repository):
 
 ```sh
 CHAPTERS=2 node src/cast/build.js

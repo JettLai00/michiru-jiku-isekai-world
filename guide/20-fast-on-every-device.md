@@ -255,7 +255,7 @@ The shoals of Blue Deep go furthest. "Schools steer entirely in the vertex shade
         vec3 shy=home+spot-guest;float part_=length(shy);spot+=shy/max(part_,.1)*max(0.,3.4-part_);
 ```
 
-The second line is the whole reaction: `guest` is the swimmer. A fish closer than 3.4 metres is moved out to 3.4 metres. For 475 fish, JavaScript only hands over that one place.
+The second line is the whole reaction: `guest` is the swimmer. A fish closer than 3.4 metres is moved out to 3.4 metres. For the 475 fish of the two shoals, JavaScript only hands over that one place.
 
 One warning: three.js does not know that your shader moves a mesh. If a mesh swings far out of its resting box, it disappears at the edge of the picture. Set `mesh.frustumCulled=false`, or give it a bigger `boundingSphere`.
 
@@ -333,7 +333,7 @@ Swinging leaves have a still shadow in this scheme. Hardly anybody notices. [Cha
 
 ## Decide the number of pixels
 
-A phone may have three real pixels for each point of the page. A canvas of 844 × 390 points would have three million of them. No phone needs that for a moving picture.
+A phone may have three real pixels for each point of the page in each direction, so nine in all. A canvas of 844 × 390 points would have three million of them. No phone needs that for a moving picture.
 
 So the game does not take what the screen offers. It has a budget:
 
@@ -349,7 +349,7 @@ So the game does not take what the screen offers. It has a budget:
 | Adaptive (`auto`), the normal one | 0.76 million | 1.9 million |
 | High detail | 2.55 million | 2.55 million |
 
-Read the formula like this: `w*h` is the number of points. `budget/(w*h)` is how many pixels each point may have. The square root turns that area into a length. Then the smallest of three wins: what the screen has, 2, or the budget. The phone from above gets 1.52 pixels for a point instead of 3, so a quarter of the work. The browser scales the picture up, and because the lines are soft and the glow is wide, it looks good.
+Read the formula like this: `w*h` is the number of points. `budget/(w*h)` is how many pixels each point may have. The square root turns that area into a length. Then the smallest of three wins: what the screen has, 2, or the budget. The phone from above gets 1.52 pixels for a point in each direction instead of 3, so a quarter of the work. The browser scales the picture up, and because the lines are soft and the glow is wide, it looks good.
 
 ### Adaptive
 

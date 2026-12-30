@@ -16,7 +16,7 @@ This chapter gets the world running on your computer, shows you how to look at i
 
 1. Install [Node.js](https://nodejs.org), version 20 or newer.
 2. On the [front page of the repository](../README.md) press **Code → Download ZIP**, and unpack the file. If you use Git, clone the repository instead.
-3. Open **Terminal** on a Mac, or **Command Prompt** on Windows. Type `cd` and a space, drag the unpacked folder into the window and press Enter.
+3. Open **Terminal** on a Mac, or **Command Prompt** on Windows. Type `cd` and a space (on Windows `cd /d` and a space), drag the unpacked folder into the window and press Enter.
 4. Type these two lines, one after the other. The first one is needed only once.
 
 ```sh
@@ -34,14 +34,14 @@ Then open <http://localhost:4173>. **Ctrl + C** in the same window stops the exp
 | F | Fly, and land again |
 | Z | Sink while flying |
 | 1 to 7 | Four star strokes, a charged stroke, the moon spell, the sun spell |
-| B | The land builds itself again, from the bare ground to the last spark. In Lake Aster every thing shows the name of its file. Any key ends the film |
+| B | The land builds itself again, from the bare ground to the last spark. In Lake Aster every thing shows the name of its file, and any key ends the film |
 | C | A wild creature builds itself in front of you. Press again for the next one |
 | L | Take the picture apart, one part at a time |
 | T | The film camera flies through the land |
 | [ and ] | The land before, the next land |
 | H | Hide the controls, for a clean picture |
 
-On a phone, held sideways, the left half of the picture walks and the right half looks around.
+The explorer also has touch controls: on a phone, held sideways, the left half of the picture walks and the right half looks around. A phone cannot open the address above, because it belongs to your computer alone. [Chapter 28](28-test-and-release.md) shows how to put a page online.
 
 You can also open one land directly: `http://localhost:4173/?land=wood`. The names are `aster`, `sunreach`, `veil`, `skysea`, `deep`, `rail`, `vale`, `stars`, `castle`, `nest`, `village`, `frost`, `spring` and `wood`, the rooms `vault`, `throne` and `train`, and `road`.
 
@@ -111,7 +111,7 @@ This matters, because "made with code only" is easy to claim.
 | `npm` is not found | Node.js is not installed, or the window was open before you installed it | Install it, then open a new window |
 | `npm install` warns about install scripts of `esbuild` | Newer versions of npm do not run them by themselves | Nothing. The explorer works without them |
 | `npm start` says it could not read `package.json` | The window is in another folder | Go into the unpacked folder with `cd`. It is the one that holds `package.json` |
-| `npm start` says the address is in use | Something else runs on port 4173 | Start it with another one: `PORT=4180 npm start` |
+| `npm start` says the address is in use | Something else runs on port 4173 | Start it with another one. Mac: `PORT=4180 npm start`. Windows: `set PORT=4180`, Enter, then `npm start` |
 | The page stays on "Building the land…" | The graphics card is still working, or WebGL 2 is off | Wait ten seconds. Then look at the console of the browser |
 | A change has no effect | The page was not loaded again | Reload. The explorer is built anew with every load |
 | The mouse does not turn the view | The browser did not give the mouse to the page | Click into the picture, or hold the button and drag |

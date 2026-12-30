@@ -135,7 +135,7 @@ flowchart LR
 
 An AI says "done" very easily. Three habits keep it honest:
 
-- **A check must run, and its result must be shown.** The full game has 65 of them. They walk every path, push against every wall, fly every camera flight and play whole boss fights, without a browser. The ones for the world are in this repository.
+- **A check must run, and its result must be shown.** The full game has 66 of them. They walk every path, push against every wall, fly every camera flight and play whole boss fights, without a browser. The ones for the world are in this repository.
 - **Somebody else looks at the work.** A fresh session that did not build the thing reviews it. It has no reason to defend it, and it regularly found real mistakes.
 - **Say what was not tried.** "Not tried on a real phone" is a useful sentence. Silence is not.
 

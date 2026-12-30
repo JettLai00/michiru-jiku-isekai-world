@@ -151,8 +151,10 @@ Every action has a key **and** a button. Nobody should need both.
 
 | Key | Action |
 |---|---|
-| W A S D, arrows | Walk |
-| Space, Shift | Jump and fly, sprint |
+| W A S D, arrows up and down | Walk |
+| Arrows left and right | Turn the view |
+| Space | Jump and fly |
+| Shift | Dash at once, and run for as long as it is held |
 | Click, E, Q | Attack, Moonburst, Sunfall |
 | F | Do what the button says: talk, pick up, open |
 | M, O, J | Map, bag, quests |
@@ -306,7 +308,7 @@ The game never opens a window by itself while you play. No offers, no "rate us",
 ## For everyone
 
 - `prefers-reduced-motion`: some people get sick from movement. The example switches off all animation. The game also switches off shaking, hit-stop and films.
-- Never say something by colour alone. The three lights of the game also have three shapes.
+- Never say something by colour alone. The spell signs of the three lights also have three shapes.
 - Text of about 15 pixels or more, even on a phone.
 - Everything that is heard can also be read.
 

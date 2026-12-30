@@ -80,7 +80,7 @@ Two rules make it work:
 
 Every land has one file of its own for the things that make a place feel used: bushes, stones, a wheat field, fences, reeds along the shore. In this view they are small. When you stand among them, they are most of what you see.
 
-They are placed by rules and by a fixed seed, never by hand and never by real chance. The same land grows every time. See [chapter 4](04-ground-and-paths.md) and [chapter 9](09-grass-trees-and-flowers.md).
+Fields and walls have fixed places. The many small things are placed by rules and by a fixed seed, never by real chance. The same land grows every time. See [chapter 4](04-ground-and-paths.md) and [chapter 9](09-grass-trees-and-flowers.md).
 
 ## Step 5: surfaces with shaders of their own
 
