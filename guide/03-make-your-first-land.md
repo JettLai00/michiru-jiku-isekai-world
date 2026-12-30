@@ -42,7 +42,7 @@ After that: [what it costs](#what-it-costs) and [how to make a real land of this
 
 ## Two ways to follow
 
-**Look first.** In this repository, run:
+**Look first.** In the folder of this repository ([chapter 1](01-start-here.md#start-the-explorer) shows how to download it), run:
 
 ```sh
 npm install

@@ -14,12 +14,17 @@ This chapter gets the world running on your computer, shows you how to look at i
 
 ## Start the explorer
 
+1. Install [Node.js](https://nodejs.org), version 20 or newer.
+2. On the [front page of the repository](../README.md) press **Code → Download ZIP**, and unpack the file. If you use Git, clone the repository instead.
+3. Open **Terminal** on a Mac, or **Command Prompt** on Windows. Type `cd` and a space, drag the unpacked folder into the window and press Enter.
+4. Type these two lines, one after the other. The first one is needed only once.
+
 ```sh
 npm install
 npm start
 ```
 
-Then open <http://localhost:4173>. The first land takes a few seconds, because the graphics card has to prepare its programs first. [Chapter 20](20-fast-on-every-device.md) explains why, and how the game hides that wait.
+Then open <http://localhost:4173>. **Ctrl + C** in the same window stops the explorer. The first land takes a few seconds, because the graphics card has to prepare its programs first. [Chapter 20](20-fast-on-every-device.md) explains why, and how the game hides that wait.
 
 | Key | What it does |
 | --- | --- |
@@ -103,6 +108,8 @@ This matters, because "made with code only" is easy to claim.
 
 | What you see | Why | What to do |
 | --- | --- | --- |
+| `npm` is not found | Node.js is not installed, or the window was open before you installed it | Install it, then open a new window |
+| `npm start` says it could not read `package.json` | The window is in another folder | Go into the unpacked folder with `cd`. It is the one that holds `package.json` |
 | `npm start` says the address is in use | Something else runs on port 4173 | Start it with another one: `PORT=4180 npm start` |
 | The page stays on "Building the land…" | The graphics card is still working, or WebGL 2 is off | Wait ten seconds. Then look at the console of the browser |
 | A change has no effect | The page was not loaded again | Reload. The explorer is built anew with every load |

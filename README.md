@@ -18,7 +18,7 @@ This is the open guide to the world of the browser game *Michiru & Jiku's Isekai
 | 14 lands | 28 kinds of wild creatures | 31 chapters | 44,000 lines of source | 0 model files |
 | :---: | :---: | :---: | :---: | :---: |
 
-**On this page:** [The 14 lands](#the-14-lands) · [Which file makes what](#which-file-makes-what) · [Why it looks so good](#why-it-looks-so-good) · [Creatures](#creatures) · [Living details](#living-details) · [Spells](#spells) · [Michiru and Jiku](#michiru-and-jiku) · [Try it yourself](#try-it-yourself) · [Your world on ISEKAI ZERO](#put-your-own-world-on-isekai-zero) · [All chapters](#all-chapters) · [Questions](#questions) · [Licence](#licence)
+**On this page:** [The 14 lands](#the-14-lands) · [Which file makes what](#which-file-makes-what) · [Why it looks so good](#why-it-looks-so-good) · [Creatures](#creatures) · [Living details](#living-details) · [Spells](#spells) · [Michiru and Jiku](#michiru-and-jiku) · [Walk through it yourself](#walk-through-the-world-on-your-own-computer) · [Your world on ISEKAI ZERO](#put-your-own-world-on-isekai-zero) · [All chapters](#all-chapters) · [Questions](#questions) · [Licence](#licence)
 
 ## The 14 lands
 
@@ -187,16 +187,23 @@ Michiru and her cat Jiku are the heroes of the game. **You see them in this pict
 
 [Chapter 22](guide/22-characters.md) explains how a finished 3D model gets the same light as the world, so that it does not look like a sticker, and how it walks without sliding feet. You can use it with a character of your own.
 
-## Try it yourself
+## Walk through the world on your own computer
 
-You need [Node.js](https://nodejs.org) 20 or newer.
+This repository holds an **explorer**: a page on which you walk and fly through all 14 lands, watch them build themselves and cast the spells. It is the world only, without the heroes, the story and the fights of the game.
 
-```sh
-npm install
-npm start          # the explorer: every land, http://localhost:4173
-npm run tutorial   # the land you build in chapter 3, http://localhost:4174
-npm test           # walks every path and pushes at every wall, without a browser
-```
+1. Install [Node.js](https://nodejs.org), version 20 or newer.
+2. At the top of this page press **Code → Download ZIP**, and unpack the file.
+3. Open **Terminal** on a Mac, or **Command Prompt** on Windows. Type `cd` and a space, drag the unpacked folder into the window and press Enter.
+4. Type these two lines, one after the other:
+
+   ```sh
+   npm install
+   npm start
+   ```
+
+5. Open <http://localhost:4173> in your browser. The first land takes a few seconds.
+
+The page runs only on your computer. **Ctrl + C** in the same window stops it. If something does not work, look at the [common mistakes](guide/01-start-here.md#common-mistakes).
 
 | Key in the explorer | What it does |
 | :---: | --- |
@@ -207,6 +214,13 @@ npm test           # walks every path and pushes at every wall, without a browse
 | **F** | Fly |
 | **1** to **7** | Spells |
 | **[** and **]** | The land before, the next land |
+
+**For builders**, two more commands:
+
+| Command | What it does |
+| --- | --- |
+| `npm run tutorial` | Shows the land you build in [chapter 3](guide/03-make-your-first-land.md), step by step, on <http://localhost:4174> |
+| `npm test` | Walks every path and pushes at every wall, without a browser |
 
 **Four ways to begin**
 
