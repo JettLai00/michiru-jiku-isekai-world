@@ -10,6 +10,7 @@ How do you know that a world is right when nobody can walk through all of it by 
 - A check is a plain JavaScript file with `assert`. No test framework.
 - Good checks ask what a player would notice: am I stuck, am I in the wall, do I fall, does the camera go under the ground?
 - What only an eye can judge is judged with pictures from fixed places.
+- You can put your own world on ISEKAI ZERO in six steps.
 - A version goes from draft to preview to live. The one before stays ready.
 - Saves have a version number, and a save that cannot be read is never overwritten.
 
@@ -390,9 +391,85 @@ The build of the game does more, and three of its steps are good habits:
 
 **Test the built game, not only the source.** Making code small can break it in rare cases, and files can be missing in the package. Some checks therefore open the finished package and look at each file.
 
+## Put your world on ISEKAI ZERO
+
+The game of this guide is an app on [ISEKAI ZERO](https://www.isekaizero.ai). An app there is a small website with an address of its own, such as `your-world.isekaizero.app`. It can let players sign in and keep their progress, and inside the phone app of ISEKAI ZERO it can have the whole screen. A world made with this guide fits as it is, because it is only a page and a script.
+
+> **Apps are experimental and in closed alpha** (30 December 2026). You have to [apply](https://www.isekaizero.ai/apps/alpha) and be approved before you can make one. Rules, limits and calls can still change, an app can be taken offline, and the data it keeps can be lost. The official pages at the end of this part are always right, even where this page has grown old.
+
+### From this repository to a live app
+
+**1. Build your world into a folder.** For the land of [chapter 3](03-make-your-first-land.md):
+
+```sh
+node guide/examples/serve.mjs --build my-app/frontend
+```
+
+The folder now holds `index.html` and `main.bundle.js`, with three.js already inside. Put the licences next to them:
+
+```sh
+cp LICENSE my-app/frontend/LICENSE.txt
+cp node_modules/three/LICENSE my-app/frontend/THREE-LICENSE.txt
+```
+
+**2. Add the button that every app needs.** It opens the player's own ISEKAI ZERO menu. Without it the app cannot go live. Put this into `my-app/frontend/index.html`, before `</body>`:
+
+<!-- code: example -->
+```html
+<button id="account" hidden
+  style="position: fixed; top: max(16px, env(safe-area-inset-top)); right: max(16px, env(safe-area-inset-right))">ISEKAI ZERO</button>
+<script>
+  // window.isekai is there by itself on ISEKAI ZERO, and missing on your own computer.
+  if (window.isekai) {
+    const account = document.getElementById('account')
+    account.hidden = false
+    account.onclick = () => isekai.player.menu()
+  }
+</script>
+```
+
+The `env(...)` parts keep the button clear of the camera of a phone. A new build writes `index.html` again, without your button. So after the first time, upload only `main.bundle.js`.
+
+**3. Create the app.** On ISEKAI ZERO open the **Create** tab and choose **Apps**. Pick a name, a subdomain and **Blank**.
+
+**4. Upload.** On a computer, right click in the **Frontend** section, choose **Upload files** and take the files that lie in `my-app/frontend`, not the folder around them. A blank app already has an `index.html`. When you are asked, replace it with yours.
+
+**5. Look at it.** Press **Preview**. Only you can see it.
+
+**6. Go live.** Run the **App check**, read what it says, then press **Go live**. The check is an automatic read of your code, not an approval. If it finds something that could harm a visitor, mend it first. After any change to a file the check has to run again.
+
+Do you work with an AI? The platform has an assistant of its own, and you can also connect the AI tool you already use through the ISEKAI ZERO MCP, on the MCP page of your account. It can then create the app, upload the build and give you a preview. The game of this guide was put online that way. [Chapter 29](29-making-it-with-ai.md) tells how to work with an AI.
+
+### What is different there
+
+| On ISEKAI ZERO | What it means for your world |
+| --- | --- |
+| Libraries load only from your own files or from `cdnjs.cloudflare.com`. Fonts also load from Google Fonts | Build three.js into your script as above. The small examples of this guide that load it from `jsdelivr` or `unpkg` stay black there |
+| A page reaches its own files and its own server code, no other server | No outside counters, no outside databases. Player saves work at once. Server and database are off in a blank app, and you switch them on when you need them |
+| Pictures, sound and video from other sites do not load | Put them into the app. The lands of this guide need none |
+| Links open only to a short list of sites | A link to GitHub, for example, is blocked |
+| In the settings of your app you choose how players leave it in the phone app: **Top bar**, which is there from the start, or **Full screen** | With Full screen, put a button into your menu that calls `isekai.app.exit()`. Without it the app cannot go live |
+| In the same settings you choose the **screen direction** | A world like this one is best **Sideways**. The phone app then turns the screen by itself |
+| Up to 30 versions are kept, drafts included | A new one pushes out the oldest, but never the live one |
+
+Two rules are easy to forget.
+
+- **Build a land of your own.** The licence lets you use the code, but ISEKAI ZERO does not allow copies of existing games, and a new name does not change that. So learn from the 14 lands, take their water, grass and light, and build another place with your own name and heroes. The explorer is for looking and learning, not for uploading.
+- **Know your code.** You answer for everything in your app, also for what an AI or somebody else wrote. The build makes the script small and hard to read, so keep the readable source. ISEKAI ZERO may ask for it.
+
+### The official pages
+
+| Page | What for |
+| --- | --- |
+| [Apply for Apps](https://www.isekaizero.ai/apps/alpha) | The way in, as long as it is a closed alpha |
+| [Guide and SDK reference](https://www.isekaizero.ai/apps/sdk) | Every step, every call, every limit |
+| [Apps Content Policy](https://docs.isekaizero.ai/books/creators-guides/page/apps-content-policy) | What an app may and may not do. Read it before you start |
+
+[Chapter 27](27-saves-friends-and-ai-people.md) shows how this game uses saves, rooms and AI people there.
+
 ## Going live
 
-The game lives as an app on ISEKAI ZERO, a platform for stories and games. The steps are the same on most hosts:
+The part above gets a first version online. This part is about every version after it. The steps are the same on most hosts:
 
 ```mermaid
 flowchart LR

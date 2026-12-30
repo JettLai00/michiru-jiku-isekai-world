@@ -67,7 +67,7 @@ Now two files that hardly change. The page:
 <!doctype html>
 <html lang="en">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Your first land</title>
 <style>
   html, body { height: 100%; margin: 0; overflow: hidden; background: #12143a }

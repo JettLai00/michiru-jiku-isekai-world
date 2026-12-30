@@ -54,7 +54,7 @@ New here? Read [1. Start here](01-start-here.md) and [16. One picture taken apar
 | 25 | [Sound and music](25-sound-and-music.md) | Wind, bells and written music in the browser |
 | 26 | [Interface](26-interface.md) | Pages, buttons and maps that stay out of the way |
 | 27 | [Saves, friends and AI people](27-saves-friends-and-ai-people.md) | Progress that is never lost, playing together, people who answer |
-| 28 | [Test and release](28-test-and-release.md) | Checks without a browser and a calm way to go live |
+| 28 | [Test and release](28-test-and-release.md) | Checks without a browser, your world on ISEKAI ZERO, and a calm way to go live |
 
 ## Working on your own
 

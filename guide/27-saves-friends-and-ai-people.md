@@ -36,7 +36,7 @@ The game uses these calls of the ISEKAI ZERO Apps SDK. An SDK is a set of ready 
 | `isekai.server.call` | Asking the game's own code on the server |
 | `isekai.app.exit` | Leaving the game |
 
-**These calls belong to the platform, not to this game, and they can change.** The official [SDK page of ISEKAI ZERO](https://www.isekaizero.ai/apps/sdk) is the reference; the older [Apps Guide](https://docs.isekaizero.ai/books/creators-guides/page/apps-guide) now leads there. Look up names, limits and rules there before you build on them. The examples in this chapter are written so that you can put any storage or any connection behind them.
+**These calls belong to the platform, not to this game, and they can change.** The official [SDK page of ISEKAI ZERO](https://www.isekaizero.ai/apps/sdk) is the reference; the older [Apps Guide](https://docs.isekaizero.ai/books/creators-guides/page/apps-guide) now leads there. Look up names, limits and rules there before you build on them. How to get a world onto the platform is in [chapter 28](28-test-and-release.md#put-your-world-on-isekai-zero). The examples in this chapter are written so that you can put any storage or any connection behind them.
 
 ## A save that is never lost
 

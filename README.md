@@ -18,7 +18,7 @@ This is the open guide to the world of the browser game *Michiru & Jiku's Isekai
 | 14 lands | 28 kinds of wild creatures | 31 chapters | 44,000 lines of source | 0 model files |
 | :---: | :---: | :---: | :---: | :---: |
 
-**On this page:** [The 14 lands](#the-14-lands) · [Which file makes what](#which-file-makes-what) · [Why it looks so good](#why-it-looks-so-good) · [Creatures](#creatures) · [Living details](#living-details) · [Spells](#spells) · [Michiru and Jiku](#michiru-and-jiku) · [Try it yourself](#try-it-yourself) · [All chapters](#all-chapters) · [Questions](#questions) · [Licence](#licence)
+**On this page:** [The 14 lands](#the-14-lands) · [Which file makes what](#which-file-makes-what) · [Why it looks so good](#why-it-looks-so-good) · [Creatures](#creatures) · [Living details](#living-details) · [Spells](#spells) · [Michiru and Jiku](#michiru-and-jiku) · [Try it yourself](#try-it-yourself) · [Your world on ISEKAI ZERO](#put-your-own-world-on-isekai-zero) · [All chapters](#all-chapters) · [Questions](#questions) · [Licence](#licence)
 
 ## The 14 lands
 
@@ -208,13 +208,26 @@ npm test           # walks every path and pushes at every wall, without a browse
 | **1** to **7** | Spells |
 | **[** and **]** | The land before, the next land |
 
-**Three ways to begin**
+**Four ways to begin**
 
 | If you want to | Start with |
 | --- | --- |
 | Understand why it is pretty | [One picture taken apart](guide/16-one-picture-taken-apart.md), 15 minutes |
 | Build something at once | [Make your first land](guide/03-make-your-first-land.md): lake, castle and windmill from an empty file, in 12 steps |
 | Make a game like this with an AI | [Making it with AI](guide/29-making-it-with-ai.md): how one person and an AI went from an early version to this in ten days |
+| Let others play your world | [Put your world on ISEKAI ZERO](guide/28-test-and-release.md#put-your-world-on-isekai-zero), in six steps |
+
+## Put your own world on ISEKAI ZERO
+
+The game runs as an app on [ISEKAI ZERO](https://www.isekaizero.ai), and yours can too. A world made with this guide is only a page and a script, so it fits as it is.
+
+| 1. Build | 2. Add one button | 3. Create | 4. Upload | 5. Go live |
+| :---: | :---: | :---: | :---: | :---: |
+| One command packs your own land into a folder | It opens the ISEKAI ZERO menu. Every app needs it | **Create → Apps** on ISEKAI ZERO, start from **Blank** | Put the files into **Frontend** and press **Preview** | Run the **App check**, then press **Go live** |
+
+[**All steps, with the code of the button**](guide/28-test-and-release.md#put-your-world-on-isekai-zero) · [Apply for Apps](https://www.isekaizero.ai/apps/alpha) · [Official guide and SDK](https://www.isekaizero.ai/apps/sdk) · [Content policy](https://docs.isekaizero.ai/books/creators-guides/page/apps-content-policy)
+
+Apps are experimental and in closed alpha (30 December 2026): you have to apply and be approved before you can make one.
 
 ## All chapters
 
