@@ -161,6 +161,8 @@ The second list slowly becomes a portrait of the taste of the owner, and a new s
 - **What goes out.** Publishing, spending and deleting wait for your word.
 - **The story.** Nobody cares about a world without somebody in it.
 
+**From your computer to the players.** Through the ISEKAI ZERO MCP the same AI can also create an app, upload the game and give you a preview: [how to connect it](28-test-and-release.md#or-let-your-ai-do-it-the-isekai-zero-mcp).
+
 ## Try it
 
 - Copy the form of the scene contract above and fill it in for your own idea, in one page.

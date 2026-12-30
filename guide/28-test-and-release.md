@@ -10,7 +10,7 @@ How do you know that a world is right when nobody can walk through all of it by 
 - A check is a plain JavaScript file with `assert`. No test framework.
 - Good checks ask what a player would notice: am I stuck, am I in the wall, do I fall, does the camera go under the ground?
 - What only an eye can judge is judged with pictures from fixed places.
-- You can put your own world on ISEKAI ZERO in six steps.
+- You can put your own world on ISEKAI ZERO in six steps, or let your AI do it through the ISEKAI ZERO MCP.
 - A version goes from draft to preview to live. The one before stays ready.
 - Saves have a version number, and a save that cannot be read is never overwritten.
 
@@ -438,7 +438,46 @@ The `env(...)` parts keep the button clear of the camera of a phone. A new build
 
 **6. Go live.** Run the **App check**, read what it says, then press **Go live**. The check is an automatic read of your code, not an approval. If it finds something that could harm a visitor, mend it first. After any change to a file the check has to run again.
 
-Do you work with an AI? The platform has an assistant of its own, and you can also connect the AI tool you already use through the ISEKAI ZERO MCP, on the MCP page of your account. It can then create the app, upload the build and give you a preview. The game of this guide was put online that way. [Chapter 29](29-making-it-with-ai.md) tells how to work with an AI.
+### Or let your AI do it: the ISEKAI ZERO MCP
+
+You do not have to press all these buttons yourself. ISEKAI ZERO has an **MCP server**: a door through which an AI tool can work on your account. The AI then writes the game, puts it into your app and gives you a link to look at it. The game of this guide is built and put online that way.
+
+**Connect it once.** In Claude Code:
+
+```sh
+claude mcp add --transport http isekai-zero https://mcp.isekaizero.ai/api/mcp
+```
+
+Then type `/mcp` in Claude Code and sign in. There is no key to copy.
+
+| Tool | Where to put the address `https://mcp.isekaizero.ai/api/mcp` |
+| --- | --- |
+| Claude on the web and on the desktop | Settings, Connectors, Add custom connector |
+| ChatGPT | Settings, Connectors, Create, with developer mode on |
+| Others, such as Cursor | The [MCP page of your account](https://www.isekaizero.ai/account/mcp) tells how |
+
+When you sign in, you see what the AI may do. To build games it must be allowed to read your apps and to create and change them.
+
+**What it can do there**
+
+- create an app, write and change its files, and upload a finished build from your computer
+- switch on the server, the database and the storage, and look for faults in the logs
+- make pictures, music, voices and videos for the game. These cost Mana or Arcane from your balance, so let it tell you the price first
+- run the App check, and give you a preview link
+
+To upload a build from your computer, the AI needs to reach your files, as Claude Code does.
+
+**What you can say to it.** Open this repository in Claude Code and try:
+
+1. *"Read chapter 3 and chapter 28 of the guide. Build a land of my own with me: a harbour at night, with a lighthouse and fog."*
+2. *"Show me pictures of it from three places. What looks weak?"*
+3. *"Create an app for it on ISEKAI ZERO, add the menu button, upload the build and give me the preview link."*
+4. *"Run the App check and tell me in simple words what it found."*
+5. When you have looked at it and like it: *"Make it live."*
+
+Everything the AI changes goes into a draft. Players see nothing of it until you say that it should go live, so keep that word for yourself. [Chapter 29](29-making-it-with-ai.md) tells how to work with an AI so that the result is good.
+
+ISEKAI ZERO also has an assistant of its own in the app editor, for those who do not use an AI tool.
 
 ### What is different there
 
@@ -462,6 +501,7 @@ Two rules are easy to forget.
 | Page | What for |
 | --- | --- |
 | [Apply for Apps](https://www.isekaizero.ai/apps/alpha) | The way in, as long as it is a closed alpha |
+| [Connect your AI](https://www.isekaizero.ai/account/mcp) | The address of the MCP server and the steps for each tool. You have to be signed in |
 | [Guide and SDK reference](https://www.isekaizero.ai/apps/sdk) | Every step, every call, every limit |
 | [Apps Content Policy](https://docs.isekaizero.ai/books/creators-guides/page/apps-content-policy) | What an app may and may not do. Read it before you start |
 

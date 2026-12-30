@@ -225,7 +225,15 @@ The game runs as an app on [ISEKAI ZERO](https://www.isekaizero.ai), and yours c
 | :---: | :---: | :---: | :---: | :---: |
 | One command packs your own land into a folder | It opens the ISEKAI ZERO menu. Every app needs it | **Create → Apps** on ISEKAI ZERO, start from **Blank** | Put the files into **Frontend** and press **Preview** | Run the **App check**, then press **Go live** |
 
-[**All steps, with the code of the button**](guide/28-test-and-release.md#put-your-world-on-isekai-zero) · [Apply for Apps](https://www.isekaizero.ai/apps/alpha) · [Official guide and SDK](https://www.isekaizero.ai/apps/sdk) · [Content policy](https://docs.isekaizero.ai/books/creators-guides/page/apps-content-policy)
+**Or let your AI build it.** Connect Claude Code, Claude, ChatGPT or another AI tool to the **ISEKAI ZERO MCP**. It can then write the game with you, create the app, upload it and give you a preview link. This game is built that way.
+
+```sh
+claude mcp add --transport http isekai-zero https://mcp.isekaizero.ai/api/mcp
+```
+
+> *"Read chapter 3 of the guide. Build a land of my own with me: a harbour at night, with a lighthouse and fog. Then put it on ISEKAI ZERO and give me the preview link."*
+
+[**Connect your AI, with more to say to it**](guide/28-test-and-release.md#or-let-your-ai-do-it-the-isekai-zero-mcp) · [**All steps by hand, with the code of the button**](guide/28-test-and-release.md#put-your-world-on-isekai-zero) · [Apply for Apps](https://www.isekaizero.ai/apps/alpha) · [Official guide and SDK](https://www.isekaizero.ai/apps/sdk) · [Content policy](https://docs.isekaizero.ai/books/creators-guides/page/apps-content-policy)
 
 Apps are experimental and in closed alpha (30 December 2026): you have to apply and be approved before you can make one.
 

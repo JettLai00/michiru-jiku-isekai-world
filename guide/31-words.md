@@ -31,6 +31,7 @@ Short explanations of the technical words in this guide.
 | **Hemisphere light** | A light with one colour from above and one from below |
 | **Instancing** | Drawing one shape many times with one order. All grass is made like this |
 | **Level of detail** | A simpler version for things that are far away |
+| **MCP** | A standard way to let an AI tool work inside another service, with your permission. ISEKAI ZERO has one, see [chapter 28](28-test-and-release.md#or-let-your-ai-do-it-the-isekai-zero-mcp) |
 | **Merging** | Joining many still shapes into one, so that they need one draw call |
 | **Noise** | A soft, irregular pattern without a visible repeat. The salt in every dish here |
 | **Normal** | The direction in which a surface looks. It decides how the light falls on it |
