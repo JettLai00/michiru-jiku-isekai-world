@@ -101,7 +101,7 @@ This matters, because "made with code only" is easy to claim.
 | Wind, water, bells and thunder | Code, made with the sound functions of the browser |
 | The faces of the traders in Lanternwick | One small painting, packed as text in [src/realms/trader-face.js](../src/realms/trader-face.js) |
 | The shapes of one creature, the Windback beetle | Drawn in a design program and packed as text in [windback-shapes.js](../src/adventure/faded/windback-shapes.js) |
-| The heroine, her cat, the 14 people and the great bosses | 3D models. Not in this repository. In the explorer the blue sea dragon is missing from the roof of his palace for that reason |
+| The heroine, her cat, the 14 people and the great bosses | 3D models. Michiru, Jiku and the 14 people are in the folder `src/models/`, the bosses are not in this repository. In the explorer the blue sea dragon is missing from the roof of his palace for that reason |
 | Interface pictures, portraits, travel paintings, story films, recorded music and voices | Made with AI tools. Not in this repository |
 
 ## Common mistakes

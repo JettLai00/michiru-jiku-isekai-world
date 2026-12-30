@@ -157,7 +157,7 @@ The second list slowly becomes a portrait of the taste of the owner, and a new s
 ## What stays with you
 
 - **Taste.** The AI offers. You say which one is right, and you must look for yourself, in the running game and on a real phone.
-- **Rights.** Check the licence of every model, font, sound and picture before you publish. The heroine of this game may be shown in it and may not be passed on, so she is not in this repository.
+- **Rights.** Check the licence of every model, font, sound and picture before you publish. The heroine of this game may be shown in it and may not be passed on. She is in this repository only because the person who made her said yes.
 - **What goes out.** Publishing, spending and deleting wait for your word.
 - **The story.** Nobody cares about a world without somebody in it.
 

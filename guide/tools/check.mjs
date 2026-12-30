@@ -42,6 +42,8 @@ for(const f of files){
     const [path,anchor]=to.split('#'),full=path?resolve(f===front?root:guide,path):guide+f
     links++;if(image){pictures++;if(label.length<12)say(m.index,'say what the picture shows: '+to)}
     if(f===front&&/^(LICENSE|THIRD-PARTY-NOTICES\.md)$/.test(path)&&await there(guide+'tools/public/'+path))continue
+    // The models lie in the public copy only (models.mjs).
+    if(whole&&f===front&&path.startsWith('src/models'))continue
     if(!await there(full)){say(m.index,'leads nowhere: '+to);continue}
     const inside=relative(root,full);if(inside.startsWith('src')&&!inside.endsWith('/')&&/\.\w+$/.test(inside)&&!open.has(inside))say(m.index,'is not in the public copy, only name it: '+to)
     if(anchor&&full.endsWith('.md')&&!(await heads(full)).includes(anchor))say(m.index,'no such heading: '+to)

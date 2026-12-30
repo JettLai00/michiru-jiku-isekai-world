@@ -11,7 +11,7 @@ The world of this game is written in code. Its people are not. Michiru, her cat 
 - The distance she has gone turns the walk cycle, never the clock. Then no foot slides.
 - Hair and cloth are chains of points on springs that must keep off the body.
 - Do the heavy work once, at build time: throw away what nobody sees, pack the numbers small, keep a light copy for phones.
-- Read the licence of a model before you use it. The model of Michiru may not be passed on, so it is not in this repository.
+- Read the licence of a model before you use it. The model of Michiru may not be passed on. It is in this repository only because the person who made it said yes, and nobody else may use it.
 
 **Files**
 

@@ -180,7 +180,7 @@ Heights are absolute, not above the ground. `look` as a path of its own is the m
   {seconds:9,fov:54,rider:[[0,11.6,78],[-1.2,12.6,58],[1.2,13.6,38],[.4,15.2,20],[0,15.6,6]],camera:{side:3.1,up:1.1,back:3.6,swing:-5.4},look:'rider'},
 ```
 
-She flies down the bridge. The camera starts 3.1 metres to her right, 1.1 above and 3.6 behind, and `swing` slides it 5.4 metres over to her left during the shot. In the explorer the rider is invisible, because her model is not in this repository, but the camera moves the same way.
+She flies down the bridge. The camera starts 3.1 metres to her right, 1.1 above and 3.6 behind, and `swing` slides it 5.4 metres over to her left during the shot. In the explorer the rider is invisible, because the explorer goes without the characters, but the camera moves the same way.
 
 ## How the film camera flies
 

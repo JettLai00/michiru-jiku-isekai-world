@@ -236,7 +236,7 @@ How it works:
 
 `196` is 14 × 14. Comparing squares saves a square root. `dayTransform` turns a place in the world into a place on the small map.
 
-This shadow is switched off in Performance mode and when a struggling device has lowered its resolution below 76 %. You do not see it in the explorer, because the characters are not part of this repository.
+This shadow is switched off in Performance mode and when a struggling device has lowered its resolution below 76 %. You do not see it in the explorer, because the explorer goes without the characters.
 
 If your game has one hero, copy this idea. A sharp shadow under the feet does more for "she stands on the ground" than a better shadow anywhere else.
 

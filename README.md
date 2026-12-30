@@ -15,7 +15,7 @@ This is the open guide to the world of the browser game *Michiru & Jiku's Isekai
 
 [**Play the game**](https://michiru-jiku-isekai.isekaizero.app/) · [**Read the guide**](guide/README.md) · [**Build your first land**](guide/03-make-your-first-land.md)
 
-| 14 lands | 28 kinds of wild creatures | 31 chapters | 44,000 lines of source | 0 model files |
+| 14 lands | 28 kinds of wild creatures | 31 chapters | 44,000 lines of source | 0 model files for the lands |
 | :---: | :---: | :---: | :---: | :---: |
 
 **On this page:** [The 14 lands](#the-14-lands) · [Which file makes what](#which-file-makes-what) · [Why it looks so good](#why-it-looks-so-good) · [Creatures](#creatures) · [Living details](#living-details) · [Spells](#spells) · [Michiru and Jiku](#michiru-and-jiku) · [Walk through it yourself](#walk-through-the-world-on-your-own-computer) · [Your world on ISEKAI ZERO](#put-your-own-world-on-isekai-zero) · [All chapters](#all-chapters) · [Questions](#questions) · [Licence](#licence)
@@ -185,7 +185,7 @@ The other spells are made from the same parts, but each has a body of its own:
 
 ![Michiru, seen from behind with a white hat and long dark hair, and her small black cat Jiku look over Lake Aster to the castle](guide/images/pair-aster.jpg)
 
-Michiru and her cat Jiku are the heroes of the game. **You see them in this picture, but their models are not in this repository** and may not be taken from the game. The same is true for the 14 people and the great bosses. Everything you see around them is code, and all of that is here.
+Michiru and her cat Jiku are the heroes of the game. **Their 3D models are in [src/models/](src/models), with the 14 people of the lands.** You may look at them and learn from them, but not use them in something of your own. The great bosses are not here. Everything you see around the two is code, and all of that is here.
 
 [Chapter 22](guide/22-characters.md) explains how a finished 3D model gets the same light as the world, so that it does not look like a sticker, and how it walks without sliding feet. You can use it with a character of your own.
 
@@ -279,6 +279,7 @@ Apps are experimental and in closed alpha (30 December 2026): you have to apply 
 | [guide/explorer/](guide/explorer) | The page that lets you walk through the lands and watch them being built |
 | [guide/examples/](guide/examples) | The small land of chapter 3, one idea at a time |
 | [src/](src) | The source of the world as it is in the game, without its story texts |
+| [src/models/](src/models) | The 3D models of Michiru, Jiku and the 14 people. Not free to use |
 
 ## Questions
 
@@ -296,4 +297,4 @@ Apps are experimental and in closed alpha (30 December 2026): you have to apply 
 
 ## Licence
 
-The code and the texts of this repository are under the [MIT License](LICENSE). These are not part of it: the names and characters of the game, the picture that shows Michiru and Jiku, the story and place texts, and the small painting in `src/realms/trader-face.js`. Parts by others are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+The code and the texts of this repository are under the [MIT License](LICENSE). These are not part of it: the names and characters of the game, the 3D models in [src/models/](src/models), the picture that shows Michiru and Jiku, the story and place texts, and the small painting in `src/realms/trader-face.js`. Parts by others are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
