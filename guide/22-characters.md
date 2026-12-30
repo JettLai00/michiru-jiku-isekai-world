@@ -426,7 +426,7 @@ Even a perfect face is dead while it stands still. Little is needed:
 
 | What | Values in the game |
 |---|---|
-| Blink | Michiru every 4.4 seconds, the others about every 2 to 3, always a fifth of a second long |
+| Blink | Michiru and Jiku about every 4.4 seconds, the people about every 2 to 3. Each blink takes about a fifth of a second |
 | Breath | A slow sine wave in the chest, one breath in about four seconds |
 | Looking at you | From 9 metres, the eyes first and the head a little later |
 | Small habits | A look aside or a shift of weight every 4 to 10 seconds |
