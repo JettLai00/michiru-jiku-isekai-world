@@ -475,7 +475,7 @@ To upload a build from your computer, the AI needs to reach your files, as Claud
 4. *"Run the App check and tell me in simple words what it found."*
 5. When you have looked at it and like it: *"Make it live."*
 
-Everything the AI changes goes into a draft. Players see nothing of it until you say that it should go live, so keep that word for yourself. [Chapter 29](29-making-it-with-ai.md) tells how to work with an AI so that the result is good.
+Every file the AI changes goes into a draft. Players see nothing of it until you say that it should go live, so keep that word for yourself. Only the settings of the app, such as its name, change at once. [Chapter 29](29-making-it-with-ai.md) tells how to work with an AI so that the result is good.
 
 ISEKAI ZERO also has an assistant of its own in the app editor, for those who do not use an AI tool.
 
