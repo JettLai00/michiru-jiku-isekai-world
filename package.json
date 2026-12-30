@@ -1,0 +1,18 @@
+{
+  "name": "michiru-jiku-isekai-world",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Michiru & Jiku Isekai World: how a whole anime world is built with code only, with the full source of the world",
+  "scripts": {
+    "start": "node guide/explorer/serve.mjs",
+    "tutorial": "node guide/examples/serve.mjs",
+    "test": "node guide/tools/test.mjs",
+    "check": "node guide/tools/check.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0",
+    "esbuild": "0.28.2"
+  }
+}

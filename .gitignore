@@ -1,0 +1,5 @@
+node_modules/
+guide/explorer/dist*/
+guide/examples/dist*/
+.DS_Store
+*.log

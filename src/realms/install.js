@@ -1,0 +1,15 @@
+import {regions} from '../regions.js'
+import {realm as castle} from './castle-data.js'
+import {realm as nest} from './nest-data.js'
+import {realm as village} from './village-data.js'
+import {build as keep} from './castle.js'
+import {build as volcano} from './nest.js'
+import {build as town} from './village.js'
+import {realm as frost} from './frost-data.js'
+import {realm as spring} from './spring-data.js'
+import {realm as wood} from './wood-data.js'
+import {build as fjord} from './frost.js'
+import {build as baths} from './spring.js'
+import {build as archive} from './wood.js'
+regions.push({...castle,build:keep},{...nest,build:volcano},{...village,build:town},
+  {...frost,build:fjord},{...spring,build:baths},{...wood,build:archive})
