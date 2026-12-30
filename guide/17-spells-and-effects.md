@@ -58,7 +58,7 @@ Notice the extra word there: it **holds its breath**. Before the greatest spell 
 
 ### One spell in slow motion
 
-https://github.com/user-attachments/assets/c4b7027d-49b9-47b1-9a14-51925104b77a
+https://github.com/user-attachments/assets/f622450a-fb85-4f59-b4c4-8530bbba8cbd
 
 This is the sun spell with its parts one by one. To play it live, open <http://localhost:4173/?film=sun>. The explosion can stand still in the air because the whole spell is worked out from its age, and the film simply holds that number: [show-sun.js](explorer/show-sun.js).
 

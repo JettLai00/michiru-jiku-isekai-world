@@ -333,7 +333,7 @@ The finished shape is built once for each kind and then shared. Building one too
 
 The numbers include the drawn ink line around each creature. The phone version comes from the same recipe with a coarser net.
 
-https://github.com/user-attachments/assets/08e413bf-9c3c-4998-ae54-c1f93f7b6ad7
+https://github.com/user-attachments/assets/8948adab-d5cb-48a0-a522-e7e413b482bd
 
 Here is the Hollow Stag, from its first bone to its first step. Everything that makes it a stag stands in one file, [stag.js](../src/adventure/faded/stag.js). A few helpers that all creatures share do the rest. To play it live, open <http://localhost:4173/?film=stag>. Press **C** in the explorer to see the other creatures come together.
 

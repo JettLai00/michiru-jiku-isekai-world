@@ -130,7 +130,7 @@ The film curve, the grade and the vignette were on in all the pictures above, be
 
 The other way round is just as useful: begin with nothing and see things arrive.
 
-https://github.com/user-attachments/assets/938d03ed-5590-438f-bb23-622831fe93d0
+https://github.com/user-attachments/assets/2f76e56e-3ae1-46d7-9290-a55668a485e0
 
 This is the finished land, and nothing in it was made for the film. Press **B** in the explorer to watch it live. The other lands build themselves too, without the file names.
 

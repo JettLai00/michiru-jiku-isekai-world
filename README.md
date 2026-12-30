@@ -2,7 +2,7 @@
 
 ### How a whole anime world is made with code only
 
-https://github.com/user-attachments/assets/938d03ed-5590-438f-bb23-622831fe93d0
+https://github.com/user-attachments/assets/2f76e56e-3ae1-46d7-9290-a55668a485e0
 
 **This castle is a `.js` file. So is the lake, and every tree.** The film starts with an empty scene and puts in one thing after the other. Each tag names the file that makes it, and you can open every one of them here.
 
@@ -118,7 +118,7 @@ And this is how the lands get their coloured shadows and warm edges. One row for
 
 ## Creatures
 
-https://github.com/user-attachments/assets/08e413bf-9c3c-4998-ae54-c1f93f7b6ad7
+https://github.com/user-attachments/assets/8948adab-d5cb-48a0-a522-e7e413b482bd
 
 The Hollow Stag is one file, [stag.js](src/adventure/faded/stag.js), 138 lines long. Its shape, its colours and all its movements are in there. A few helpers that all creatures share do the rest. The film as a file: [build-stag.mp4](guide/films/build-stag.mp4)
 
@@ -149,7 +149,7 @@ Press **C** in the explorer and creatures build themselves in front of you. [Cha
 
 ## Spells
 
-https://github.com/user-attachments/assets/c4b7027d-49b9-47b1-9a14-51925104b77a
+https://github.com/user-attachments/assets/f622450a-fb85-4f59-b4c4-8530bbba8cbd
 
 The film shows one spell, the Sun. First in slow motion, on an empty stage. Then the explosion stands still in the air while its parts come in one after the other, each with the file that draws it. At the end you see the same spell at full speed: all of it is over in 3.4 seconds.
 

@@ -2,7 +2,7 @@
 
 How a browser game with 14 lands is made with code only, and how to make something like it.
 
-https://github.com/user-attachments/assets/938d03ed-5590-438f-bb23-622831fe93d0
+https://github.com/user-attachments/assets/2f76e56e-3ae1-46d7-9290-a55668a485e0
 
 Every name in this film is a file you can open. All 13 files together are 237 KB. One screenshot of the finished scene is 17 times as much. The film as a file: [build-aster.mp4](films/build-aster.mp4)
 
