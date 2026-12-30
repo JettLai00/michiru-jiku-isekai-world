@@ -75,7 +75,7 @@ node src/adventure/check-light.js
 
 A check that is content prints one line and ends. One that is not throws an error, and the process ends with a code other than 0. Every tool understands that.
 
-The game has 66 checks. One small script starts them all at the same time, because they share nothing. Here is a runner you can use:
+The game has about 70 checks. One small script starts them all at the same time, because they share nothing. Here is a runner you can use:
 
 <!-- code: example -->
 ```js
